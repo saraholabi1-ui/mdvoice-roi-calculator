@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Physician Growth Engine</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="calculator-container">
+
+        <img src="download.png"
+             alt="MD Voice Logo"
+             class="logo">
+
+        <h1>Physician Growth Engine</h1>
+
+        <p class="subtitle">
+            Discover how much revenue your clinic could recover with MD Voice.
+        </p>
+
+
+
+        <div class="split-layout">
+
+
+
+            <!-- INPUTS -->
+
+            <div class="inputs-section">
+
+                <div class="input-group">
+
+                    <label>
+                        Number of Physicians
+                    </label>
+
+                    <input type="number"
+                           id="physicians">
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <label>
+                        Patients Per Day
+                    </label>
+
+                    <input type="number"
+                           id="patients">
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <label>
+                        Documentation Time Per Patient (minutes)
+                    </label>
+
+                    <input type="number"
+                           id="docTime">
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <label>
+                        Average Revenue Per Appointment ($)
+                    </label>
+
+                    <input type="number"
+                           id="revenue">
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RESULTS -->
+
+            <div class="results-section">
+
+                <div class="results">
+
+                    <h2>
+                        Results
+                    </h2>
+
+
+
+                    <!-- IMPACT SUMMARY -->
+
+                    <div class="impact-summary">
+
+                        <h2>
+                            Projected Annual Clinic Impact
+                        </h2>
+
+                        <p id="impactSummaryValue">
+                            $0
+                        </p>
+
+                        <span>
+                            Estimated annual revenue recovery opportunity.
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- RESULT CARD 1 -->
+
+                    <div class="result-card">
+
+                        <h3>
+                            Documentation Hours Lost
+                        </h3>
+
+                        <p id="hoursResult">
+                            Enter clinic data to view projected savings.
+                        </p>
+
+                        <span class="result-note">
+                            Based on estimated annual clinic activity.
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- RESULT CARD 2 -->
+
+                    <div class="result-card">
+
+                        <h3>
+                            Estimated Revenue Lost
+                        </h3>
+
+                        <p id="revenueResult">
+                            —
+                        </p>
+
+                        <span class="result-note">
+                            Based on estimated annual clinic activity.
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- RESULT CARD 3 -->
+
+                    <div class="result-card">
+
+                        <h3>
+                            Documentation Burden Reduced
+                        </h3>
+
+                        <p id="savingsResult">
+                            —
+                        </p>
+
+                        <span class="result-note">
+                            Estimated reduction in documentation workload.
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CTA -->
+
+        <div class="cta-section">
+
+            <h2>
+                Ready to Recover Lost Revenue?
+            </h2>
+
+            <p>
+                Discover how MD Voice can streamline documentation,
+                reduce physician burnout, and improve clinic efficiency.
+            </p>
+
+            <a href="https://mdvoice.ai"
+               target="_blank"
+               class="demo-btn">
+                Book a Demo
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
